@@ -1,12 +1,14 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
-          content="Jesudas George — Software Engineer & MS CS student at Santa Clara University with 6 years of experience in Java, Spring Boot, Python, AWS, Azure, GCP, and distributed banking systems.">
+        content="Jesudas George — Software Engineer & MS CS student at Santa Clara University with 6 years of experience in Java, Spring Boot, Python, AWS, Azure, GCP, and distributed banking systems.">
     <meta property="og:title" content="Jesudas George | Software Engineer">
-    <meta property="og:description" content="6 years building enterprise distributed systems, cloud-native backends, and secure banking platforms. Open to full-time Software Engineering roles.">
+    <meta property="og:description"
+        content="6 years building enterprise distributed systems, cloud-native backends, and secure banking platforms. Open to full-time Software Engineering roles.">
     <meta property="og:type" content="website">
     <meta name="theme-color" content="#000000">
 
@@ -18,14 +20,16 @@
     <!-- Clean geometric sans-serif + crisp mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+        rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<a href="#main" class="skip-link">Skip to main content</a>
+    <a href="#main" class="skip-link">Skip to main content</a>
 
 <!-- ================= HEADER (Uber-style minimal top bar) ================= -->
 <header class="navbar" id="navbar">
@@ -34,11 +38,12 @@
             Jesudas George
         </a>
 
-        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navMenu">
-            <span class="menu-bar"></span>
-            <span class="menu-bar"></span>
-            <span class="menu-bar"></span>
-        </button>
+            <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu"
+                aria-expanded="false" aria-controls="navMenu">
+                <span class="menu-bar"></span>
+                <span class="menu-bar"></span>
+                <span class="menu-bar"></span>
+            </button>
 
         <nav id="navMenu" aria-label="Primary navigation">
             <a href="#experience">Experience</a>
@@ -51,7 +56,7 @@
     </div>
 </header>
 
-<main id="main">
+    <main id="main">
 
 <!-- ================= HERO (Uber-inspired split layout + Quick Action Card) ================= -->
 <section id="home" class="hero">
@@ -228,10 +233,8 @@
                     <span>Grafana</span>
                     <span>Banking</span>
                 </div>
-            </article>
-        </div>
-    </div>
-</section>
+            </div>
+        </section>
 
 <!-- ================= PROJECTS ================= -->
 <section id="projects" class="section">
@@ -320,6 +323,7 @@
                     <span>Web Hooks</span><span>React</span>
                 </div>
             </div>
+        </section>
 
             <div class="surface-card skill-card">
                 <h3>Cloud Ecosystems</h3>
@@ -327,7 +331,6 @@
                     <span>AWS Lambda</span><span>S3</span><span>API Gateway</span>
                     <span>Step Functions</span><span>SQS</span><span>Azure Functions</span><span>GCP</span>
                 </div>
-            </div>
 
             <div class="surface-card skill-card">
                 <h3>NoSQL &amp; Storage</h3>
@@ -344,6 +347,7 @@
                     <span>SOAP</span><span>Kafka</span><span>RabbitMQ</span><span>Web Sockets</span>
                 </div>
             </div>
+        </section>
 
             <div class="surface-card skill-card">
                 <h3>Containers &amp; Security</h3>
@@ -351,7 +355,6 @@
                     <span>Docker</span><span>Kubernetes</span><span>Security Multithreading</span>
                     <span>JWT</span><span>Transaction Management</span>
                 </div>
-            </div>
 
             <div class="surface-card skill-card">
                 <h3>Automation &amp; Tools</h3>
@@ -383,7 +386,6 @@
                 <span class="muted-small">Aug 2015 – May 2019</span>
                 <h3>Bachelor of Technology in Computer Science</h3>
                 <p>NMAM Institute of Technology · Karnataka, India</p>
-                <span class="tag-pill">CGPA: 8.14</span>
             </article>
         </div>
 
@@ -402,9 +404,7 @@
                     <span class="muted-small">Amazon Web Services</span>
                 </div>
             </div>
-        </div>
-    </div>
-</section>
+        </section>
 
 <!-- ================= CONTACT ================= -->
 <section id="contact" class="section section-muted">
@@ -436,6 +436,8 @@
                         <button type="button" class="mini-pill" data-copy="+1 (669) 210-3556" data-label="Phone">Copy</button>
                     </div>
                 </div>
+            </div>
+        </section>
 
                 <div class="contact-tile">
                     <span class="bento-eyebrow">LINKEDIN</span>
@@ -443,7 +445,6 @@
                     <div class="tile-actions">
                         <a href="https://www.linkedin.com/in/jesudas-george/" target="_blank" rel="noopener noreferrer" class="mini-pill dark">Open ↗</a>
                     </div>
-                </div>
 
                 <div class="contact-tile">
                     <span class="bento-eyebrow">GITHUB</span>
@@ -453,11 +454,18 @@
                     </div>
                 </div>
             </div>
+        </section>
         </div>
-    </div>
-</section>
+    </footer>
 
-</main>
+    <!-- ================= PROJECT DETAILS MODAL ================= -->
+    <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+        <div class="modal-card">
+            <button type="button" class="modal-close" id="modalClose" aria-label="Close project details">×</button>
+            <span class="modal-kicker" id="modalKicker">Project Details</span>
+            <h3 id="modalTitle"></h3>
+            <p class="modal-date" id="modalDate"></p>
+            <p class="modal-summary" id="modalSummary"></p>
 
 <!-- ================= FOOTER ================= -->
 <footer>
@@ -498,11 +506,11 @@
             <button type="button" class="btn btn-secondary btn-sm" id="modalDone">Close</button>
         </div>
     </div>
-</div>
 
 <!-- Toast -->
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="script.js"></script>
+    <script src="script.js"></script>
 </body>
+
 </html>
