@@ -3,825 +3,626 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <meta name="description"
-          content="Jesudas George - Software Engineer specializing in Java, Spring Boot, AWS, Microservices and Cloud Computing.">
+          content="Jesudas George — Software Engineer & MS CS student at Santa Clara University with 6 years of experience in Java, Spring Boot, Python, AWS, Azure, GCP, and distributed banking systems.">
+    <meta property="og:title" content="Jesudas George | Software Engineer">
+    <meta property="og:description" content="6 years building enterprise distributed systems, cloud-native backends, and secure banking platforms. Open to full-time Software Engineering roles.">
+    <meta property="og:type" content="website">
+    <meta name="theme-color" content="#1d4ed8">
 
     <title>Jesudas George | Software Engineer</title>
+
+    <!-- Minimal inline SVG favicon -->
+    <link rel="icon" type="image/svg+xml"
+          href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d4ed8'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial,sans-serif' font-weight='800' font-size='30' fill='%23ffffff'%3EJG%3C/text%3E%3C/svg%3E">
+
+    <!-- Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
+<a href="#main" class="skip-link">Skip to main content</a>
+
 <!-- ================= NAVIGATION ================= -->
-
-<header class="navbar">
-
+<header class="navbar" id="navbar">
     <div class="container nav-container">
-
-        <a href="#home" class="logo">
-            Jesudas<span>.</span>
+        <a href="#home" class="logo" aria-label="Jesudas George Home">
+            Jesudas<span class="logo-accent"> George</span>
         </a>
 
-        <button class="menu-toggle" id="menuToggle">
-            ☰
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navMenu">
+            <span class="menu-bar"></span>
+            <span class="menu-bar"></span>
+            <span class="menu-bar"></span>
         </button>
 
-        <nav id="navMenu">
-
-            <a href="#home">Home</a>
+        <nav id="navMenu" aria-label="Primary navigation">
             <a href="#about">About</a>
             <a href="#experience">Experience</a>
             <a href="#projects">Projects</a>
             <a href="#skills">Skills</a>
             <a href="#education">Education</a>
-            <a href="#contact">Contact</a>
-
+            <a href="Jesudas_George_Resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
+            <a href="#contact" class="nav-cta">Contact</a>
         </nav>
-
     </div>
-
 </header>
 
+<main id="main">
 
 <!-- ================= HERO ================= -->
-
 <section id="home" class="hero">
-
     <div class="container hero-content">
-
         <div class="hero-text">
-
-            <p class="eyebrow">
-                SOFTWARE ENGINEER · MS COMPUTER SCIENCE
-            </p>
+            <div class="availability-badge">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span>Open to Full-Time Software Engineering Roles</span>
+            </div>
 
             <h1>
                 Building reliable
-                <span>backend systems.</span>
+                <span class="text-accent">distributed systems.</span>
             </h1>
 
             <p class="hero-description">
-
-                I'm Jesudas George, a software engineer with 6+ years
-                of experience building Java/Spring Boot microservices,
-                cloud applications and distributed systems.
-
-                Currently pursuing my MS in Computer Science &
-                Engineering at Santa Clara University.
-
+                I’m <strong>Jesudas George</strong>, an MS in Computer Science student at <strong>Santa Clara University</strong> with <strong>6 years of experience</strong> designing enterprise microservices, cloud-native backends, and secure banking platforms across <strong>Java, Spring Boot, Python, AWS, Azure, and GCP</strong>.
             </p>
+
+            <!-- Highlighted Direct Contact Strip -->
+            <div class="hero-contact-bar" aria-label="Direct contact details">
+                <a href="mailto:jesudasgeorge@gmail.com" class="contact-pill">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <rect x="2" y="4" width="20" height="16" rx="2"/>
+                        <path d="m22 7-10 6L2 7"/>
+                    </svg>
+                    jesudasgeorge@gmail.com
+                </a>
+                <a href="tel:+16692103556" class="contact-pill">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+                    </svg>
+                    +1 (669) 210-3556
+                </a>
+                <span class="contact-pill pill-location">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+                        <circle cx="12" cy="10" r="3"/>
+                    </svg>
+                    Santa Clara, CA
+                </span>
+            </div>
 
             <div class="hero-buttons">
-
-                <a href="#projects" class="btn btn-primary">
-                    View My Work
+                <a href="Jesudas_George_Resume.pdf" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                        <path d="M8 2v8m0 0L5 7m3 3 3-3M2.5 13h11" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    Download Resume (PDF)
                 </a>
-
                 <a href="#contact" class="btn btn-secondary">
-                    Contact Me
+                    Contact Details
                 </a>
-
+                <a href="https://www.linkedin.com/in/jesudas-george/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light">
+                    LinkedIn ↗
+                </a>
+                <a href="https://github.com/jesugeorge" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light">
+                    GitHub ↗
+                </a>
             </div>
-
-            <div class="quick-stats">
-
-                <div>
-                    <strong>6+</strong>
-                    <span>Years Experience</span>
-                </div>
-
-                <div>
-                    <strong>Java</strong>
-                    <span>Backend Focus</span>
-                </div>
-
-                <div>
-                    <strong>AWS</strong>
-                    <span>Cloud</span>
-                </div>
-
-            </div>
-
         </div>
 
-
-        <!-- Terminal -->
-
-        <div class="terminal-container">
-
-            <div class="terminal">
-
-                <div class="terminal-header">
-
-                    <span></span>
-                    <span></span>
-                    <span></span>
-
-                    <label>
-                        jesudas@portfolio
-                    </label>
-
+        <!-- Clean Light Profile Summary Card -->
+        <aside class="profile-card" aria-label="Career impact summary">
+            <div class="profile-card-header">
+                <div class="avatar-initials" aria-hidden="true">JG</div>
+                <div>
+                    <h2>Jesudas George</h2>
+                    <p>Lead Software Engineer · MS CS ’27</p>
                 </div>
-
-                <div class="terminal-body">
-
-                    <p>
-                        <span class="terminal-symbol">$</span>
-                        whoami
-                    </p>
-
-                    <p class="terminal-green">
-                        Jesudas George
-                    </p>
-
-                    <p>
-                        <span class="terminal-symbol">$</span>
-                        specialization
-                    </p>
-
-                    <p class="terminal-green">
-                        Backend Engineering
-                    </p>
-
-                    <p>
-                        <span class="terminal-symbol">$</span>
-                        stack
-                    </p>
-
-                    <p class="terminal-green">
-                        Java · Spring Boot · AWS
-                    </p>
-
-                    <p>
-                        <span class="terminal-symbol">$</span>
-                        currently_learning
-                    </p>
-
-                    <p class="terminal-green">
-                        Machine Learning
-                    </p>
-
-                    <p>
-                        <span class="terminal-symbol">$</span>
-                        status
-                    </p>
-
-                    <p class="terminal-green">
-                        Building & learning...
-                    </p>
-
-                    <span class="cursor">▋</span>
-
-                </div>
-
             </div>
 
-        </div>
+            <div class="profile-metrics">
+                <div class="metric-box">
+                    <strong>6+ yrs</strong>
+                    <span>Backend &amp; Cloud Engineering</span>
+                </div>
+                <div class="metric-box">
+                    <strong>55</strong>
+                    <span>Microservices Upgraded (GDPR)</span>
+                </div>
+                <div class="metric-box">
+                    <strong>30%</strong>
+                    <span>Lower Query Delays &amp; Higher Quality</span>
+                </div>
+                <div class="metric-box">
+                    <strong>10,000+</strong>
+                    <span>Developer Hours Saved Annually</span>
+                </div>
+            </div>
 
+            <div class="profile-quick-actions">
+                <button type="button" class="quick-copy-btn" data-copy="jesudasgeorge@gmail.com" data-label="Email">
+                    Copy Email
+                </button>
+                <button type="button" class="quick-copy-btn" data-copy="+1 (669) 210-3556" data-label="Phone">
+                    Copy Phone
+                </button>
+            </div>
+        </aside>
     </div>
-
 </section>
-
 
 <!-- ================= ABOUT ================= -->
-
-<section id="about" class="section">
-
+<section id="about" class="section section-alt">
     <div class="container">
-
-        <p class="section-label">
-            01 — ABOUT
-        </p>
-
-        <div class="two-column">
-
-            <div>
-
-                <h2>
-                    Engineer first.
-                    <br>
-                    Curious always.
-                </h2>
-
-            </div>
-
-            <div>
-
-                <p class="large-text">
-
-                    I enjoy solving backend problems where reliability,
-                    scalability and clean engineering matter.
-
-                </p>
-
-                <p>
-
-                    I have worked across retail, banking, CRM and
-                    enterprise software environments, building REST APIs,
-                    microservices and cloud applications.
-
-                </p>
-
-                <p>
-
-                    My professional experience includes Java, Spring Boot,
-                    AWS, Docker, databases, Elasticsearch, authentication,
-                    production troubleshooting and system modernization.
-
-                </p>
-
-                <p>
-
-                    Alongside industry experience, I'm currently expanding
-                    my knowledge in Machine Learning, Data Structures,
-                    Algorithms and Cloud-Native systems.
-
-                </p>
-
-            </div>
-
+        <div class="section-heading">
+            <p class="section-label">01 — ABOUT</p>
+            <h2>Summary</h2>
         </div>
 
+        <div class="about-grid">
+            <div class="about-copy">
+                <p class="large-text">
+                    MS in Computer Science student at Santa Clara University with 6 years of experience building enterprise distributed systems, cloud-native backends, and secure banking platforms.
+                </p>
+                <p>
+                    I specialize in <strong>Java, Spring Boot, and Python</strong>, with hands-on experience orchestrating multi-cloud environments across <strong>AWS, Azure, and GCP</strong>. I focus on applying solid design patterns, Hibernate/ORM best practices, and scalable NoSQL storage including DynamoDB, MongoDB, and Azure Cosmos DB.
+                </p>
+                <p>
+                    Across roles at <strong>Persistent Systems</strong>, <strong>Accolite Digital</strong>, and <strong>Accenture</strong>, I’ve delivered resilient REST APIs, message-driven event streams (Kafka, RabbitMQ, SQS), automated CI/CD pipelines, and measurable reliability improvements in production.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <h3>Quick Details</h3>
+                <dl class="info-list">
+                    <div>
+                        <dt>Location</dt>
+                        <dd>Santa Clara, CA</dd>
+                    </div>
+                    <div>
+                        <dt>Email</dt>
+                        <dd><a href="mailto:jesudasgeorge@gmail.com">jesudasgeorge@gmail.com</a></dd>
+                    </div>
+                    <div>
+                        <dt>Phone</dt>
+                        <dd><a href="tel:+16692103556">+1 (669) 210-3556</a></dd>
+                    </div>
+                    <div>
+                        <dt>LinkedIn</dt>
+                        <dd><a href="https://www.linkedin.com/in/jesudas-george/" target="_blank" rel="noopener noreferrer">linkedin.com/in/jesudas-george</a></dd>
+                    </div>
+                    <div>
+                        <dt>GitHub</dt>
+                        <dd><a href="https://github.com/jesugeorge" target="_blank" rel="noopener noreferrer">github.com/jesugeorge</a></dd>
+                    </div>
+                    <div>
+                        <dt>Certifications</dt>
+                        <dd>2× AWS Certified</dd>
+                    </div>
+                </dl>
+            </div>
+        </div>
     </div>
-
 </section>
-
 
 <!-- ================= EXPERIENCE ================= -->
-
-<section id="experience" class="section dark-section">
-
+<section id="experience" class="section">
     <div class="container">
+        <div class="section-heading">
+            <p class="section-label">02 — EXPERIENCE</p>
+            <h2>Professional Experience</h2>
+            <p class="section-sub">6+ years progressing from Application Development Senior Analyst to Lead Software Engineer.</p>
+        </div>
 
-        <p class="section-label">
-            02 — EXPERIENCE
-        </p>
-
-        <h2>
-            Professional Experience
-        </h2>
-
-
-        <div class="timeline">
-
-
-            <!-- Persistent -->
-
-            <article class="experience-item">
-
-                <div class="experience-date">
-                    2024 — 2025
+        <div class="experience-list">
+            <!-- Persistent Systems -->
+            <article class="exp-card">
+                <div class="exp-meta">
+                    <span class="exp-date">Feb 2024 – Sep 2025</span>
+                    <span class="exp-location">Mumbai, India</span>
+                    <span class="exp-badge">Lead Role</span>
                 </div>
-
-                <div class="experience-content">
-
-                    <h3>
-                        Lead Software Engineer
-                    </h3>
-
-                    <h4>
-                        Persistent Systems
-                    </h4>
-
-                    <p>
-
-                        Built and maintained Java/Spring Boot REST
-                        microservices for enterprise applications.
-
-                        Worked on service modernization, GDPR-related
-                        upgrades, authentication, Elasticsearch integrations,
-                        testing, SLA analysis, RCA and technical knowledge
-                        transfer.
-
-                    </p>
-
+                <div class="exp-body">
+                    <h3>Lead Software Engineer</h3>
+                    <h4>Persistent Systems</h4>
+                    <ul class="bullet-list">
+                        <li>Drove the upgrade of <strong>55 microservices</strong> from <strong>Spring Boot 2.7 to 3.2</strong> for <strong>GDPR compliance</strong> by upgrading Jetty, HTTP client, and Spring dependencies; executed unit, integration, and regression testing.</li>
+                        <li>Implemented secure bi-directional streams using <strong>Web Sockets</strong> to transmit balance updates, caching transactional states in optimized <strong>Oracle DB</strong> tables to <strong>lower query delays by 30%</strong>.</li>
+                        <li>Guided development of diagnostic models using predictive AI/ML routines, establishing technical guardrails aligned with responsible AI principles to protect consumer privacy.</li>
+                    </ul>
                     <div class="tags">
-
                         <span>Java</span>
-                        <span>Spring Boot</span>
+                        <span>Spring Boot 3.2</span>
                         <span>Microservices</span>
-                        <span>AWS</span>
-                        <span>Elasticsearch</span>
-
+                        <span>GDPR</span>
+                        <span>Web Sockets</span>
+                        <span>Oracle DB</span>
+                        <span>AI / ML</span>
                     </div>
-
                 </div>
-
             </article>
 
-
-            <!-- Accolite -->
-
-            <article class="experience-item">
-
-                <div class="experience-date">
-                    2023 — 2024
+            <!-- Accolite Digital -->
+            <article class="exp-card">
+                <div class="exp-meta">
+                    <span class="exp-date">Nov 2023 – Feb 2024</span>
+                    <span class="exp-location">Mumbai, India</span>
+                    <span class="exp-badge">Senior Role</span>
                 </div>
-
-                <div class="experience-content">
-
-                    <h3>
-                        Senior Software Engineer
-                    </h3>
-
-                    <h4>
-                        Accolite
-                    </h4>
-
-                    <p>
-
-                        Developed backend services and REST APIs using
-                        Java and Spring Boot for enterprise applications.
-
-                        Contributed to software development, production
-                        support and application maintenance.
-
-                    </p>
-
+                <div class="exp-body">
+                    <h3>Senior Software Engineer</h3>
+                    <h4>Accolite Digital</h4>
+                    <ul class="bullet-list">
+                        <li>Designed high-throughput payment ingestion pipelines and modular <strong>REST APIs</strong> on <strong>AWS</strong>, integrating real-time transaction updates while maintaining payment industry compliance.</li>
+                        <li>Collaborated on full-scale system debugging using <strong>GitHub Copilot</strong> to generate predictive edge-case datasets, accelerating active sprint timelines and improving code test metrics.</li>
+                    </ul>
                     <div class="tags">
-
                         <span>Java</span>
-                        <span>Spring Boot</span>
                         <span>REST APIs</span>
-
+                        <span>AWS</span>
+                        <span>Payment Systems</span>
+                        <span>GitHub Copilot</span>
                     </div>
-
                 </div>
-
             </article>
-
 
             <!-- Accenture -->
-
-            <article class="experience-item">
-
-                <div class="experience-date">
-                    2019 — 2023
+            <article class="exp-card">
+                <div class="exp-meta">
+                    <span class="exp-date">Jul 2019 – Nov 2023</span>
+                    <span class="exp-location">Mumbai, India</span>
+                    <span class="exp-badge">4+ Years</span>
                 </div>
-
-                <div class="experience-content">
-
-                    <h3>
-                        Software Engineer
-                    </h3>
-
-                    <h4>
-                        Accenture
-                    </h4>
-
-                    <p>
-
-                        Developed Java/Spring Boot applications and
-                        cloud workloads using AWS and Docker.
-
-                        Worked on performance improvements,
-                        automation and enterprise software development.
-
-                    </p>
-
+                <div class="exp-body">
+                    <h3>Application Development Senior Analyst</h3>
+                    <h4>Accenture</h4>
+                    <ul class="bullet-list">
+                        <li>Supervised automated <strong>CI/CD pipelines</strong> and monitoring dashboards using <strong>Splunk</strong> and <strong>Grafana</strong>, empowering support teams to troubleshoot, debug, and optimize execution clusters efficiently.</li>
+                        <li>Constructed custom automation tools using <strong>Python</strong> to validate payment tables, running rigorous unit and integration testing modules to <strong>raise software quality by 30%</strong>.</li>
+                        <li>Resolved complex thread deadlock anomalies across legacy banking architectures, <strong>eliminating over 10,000 developer friction hours annually</strong> through targeted database and network optimizations.</li>
+                    </ul>
                     <div class="tags">
-
                         <span>Java</span>
-                        <span>Spring Boot</span>
-                        <span>AWS</span>
-                        <span>Docker</span>
-
+                        <span>Python</span>
+                        <span>CI/CD</span>
+                        <span>Splunk</span>
+                        <span>Grafana</span>
+                        <span>Testing</span>
+                        <span>Banking</span>
                     </div>
-
                 </div>
-
             </article>
-
-
         </div>
-
     </div>
-
 </section>
-
 
 <!-- ================= PROJECTS ================= -->
-
-<section id="projects" class="section">
-
+<section id="projects" class="section section-alt">
     <div class="container">
-
-        <p class="section-label">
-            03 — PROJECTS
-        </p>
-
         <div class="section-heading">
-
-            <h2>
-                Selected Projects
-            </h2>
-
-            <p>
-                A few projects showcasing my engineering interests.
-            </p>
-
+            <p class="section-label">03 — PROJECTS</p>
+            <h2>Featured Projects</h2>
+            <p class="section-sub">Production-grade cloud, serverless, and distributed backend engineering work.</p>
         </div>
-
 
         <div class="project-grid">
-
-
             <!-- Project 1 -->
-
-            <article class="project-card featured">
-
-                <span class="project-number">
-                    01
-                </span>
-
-                <h3>
-                    ResumeTailoring
-                </h3>
-
-                <p>
-
-                    A Python-based workflow for tailoring a master resume
-                    to job descriptions using local LLM tooling and
-                    LaTeX-generated PDFs.
-
-                </p>
-
-                <div class="tags">
-
-                    <span>Python</span>
-                    <span>LLM</span>
-                    <span>LaTeX</span>
-
+            <article class="project-card">
+                <div class="project-header">
+                    <span class="project-number">PROJECT 01</span>
+                    <span class="project-date">Feb 2024 – Sep 2025</span>
                 </div>
-
-                <a
-                    href="https://github.com/YOUR_GITHUB_USERNAME"
-                    target="_blank"
-                    rel="noopener noreferrer">
-
-                    View on GitHub ↗
-
-                </a>
-
+                <h3>Serverless Document Orchestration &amp; Multi-Cloud Pipeline</h3>
+                <p>
+                    Scalable document ingestion engine on AWS using Python and Java to orchestrate unstructured file transformations via Step Functions, S3 event triggers, API Gateway, and concurrent Lambda functions.
+                </p>
+                <ul class="project-highlights">
+                    <li>Parsed nested XML/JSON and transformed templates via custom XSLT rules.</li>
+                    <li>Configured async event streams with SQS, DynamoDB, and OpenText Media Management (OTMM) indexing.</li>
+                    <li>Containerized with Docker &amp; Kubernetes, managing sharded updates with Flyway DB migrations and JWT security.</li>
+                </ul>
+                <div class="tags">
+                    <span>AWS Lambda</span>
+                    <span>Step Functions</span>
+                    <span>API Gateway</span>
+                    <span>SQS</span>
+                    <span>DynamoDB</span>
+                    <span>Docker</span>
+                    <span>Kubernetes</span>
+                    <span>Flyway</span>
+                </div>
+                <div class="project-footer">
+                    <button type="button" class="btn btn-primary btn-sm" data-project="serverless">
+                        View Architecture Details
+                    </button>
+                    <a href="https://github.com/jesugeorge" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light btn-sm">
+                        GitHub ↗
+                    </a>
+                </div>
             </article>
-
 
             <!-- Project 2 -->
-
             <article class="project-card">
-
-                <span class="project-number">
-                    02
-                </span>
-
-                <h3>
-                    Cloud-Native Microservices
-                </h3>
-
-                <p>
-
-                    A backend architecture demonstrating Spring Boot
-                    microservices, REST APIs, authentication,
-                    persistence and cloud deployment.
-
-                </p>
-
-                <div class="tags">
-
-                    <span>Java</span>
-                    <span>Spring Boot</span>
-                    <span>AWS</span>
-
+                <div class="project-header">
+                    <span class="project-number">PROJECT 02</span>
+                    <span class="project-date">Nov 2023 – Feb 2024</span>
                 </div>
-
-                <a
-                    href="https://github.com/YOUR_GITHUB_USERNAME"
-                    target="_blank"
-                    rel="noopener noreferrer">
-
-                    View on GitHub ↗
-
-                </a>
-
-            </article>
-
-
-            <!-- Project 3 -->
-
-            <article class="project-card">
-
-                <span class="project-number">
-                    03
-                </span>
-
-                <h3>
-                    ML Anomaly Detection
-                </h3>
-
+                <h3>Distributed Cryptographic Token Ledger &amp; Multi-Cloud Gateway</h3>
                 <p>
-
-                    An applied machine learning project exploring
-                    anomaly detection for cloud-native microservices
-                    using service metrics and request behavior.
-
+                    Multi-cloud backend gateway translating legacy SOAP envelopes into modern JSON APIs using GCP virtual instances and Azure Cosmos DB schemas for high-availability data persistence.
                 </p>
-
+                <ul class="project-highlights">
+                    <li>Modernized legacy SOAP-to-JSON translation layer for seamless downstream consumption.</li>
+                    <li>Implemented relational &amp; NoSQL modeling with Hibernate/ORM across PostgreSQL and MongoDB clusters.</li>
+                    <li>Engineered resilient asynchronous event routing using RabbitMQ and Apache Kafka.</li>
+                </ul>
                 <div class="tags">
-
-                    <span>Python</span>
-                    <span>Machine Learning</span>
-                    <span>Cloud</span>
-
+                    <span>SOAP / JSON</span>
+                    <span>GCP</span>
+                    <span>Azure Cosmos DB</span>
+                    <span>Hibernate / ORM</span>
+                    <span>Postgres</span>
+                    <span>MongoDB</span>
+                    <span>Kafka</span>
+                    <span>RabbitMQ</span>
                 </div>
-
-                <a
-                    href="https://github.com/YOUR_GITHUB_USERNAME"
-                    target="_blank"
-                    rel="noopener noreferrer">
-
-                    View on GitHub ↗
-
-                </a>
-
+                <div class="project-footer">
+                    <button type="button" class="btn btn-primary btn-sm" data-project="ledger">
+                        View Architecture Details
+                    </button>
+                    <a href="https://github.com/jesugeorge" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light btn-sm">
+                        GitHub ↗
+                    </a>
+                </div>
             </article>
-
-
         </div>
-
     </div>
-
 </section>
-
 
 <!-- ================= SKILLS ================= -->
-
-<section id="skills" class="section skills-section">
-
+<section id="skills" class="section">
     <div class="container">
-
-        <p class="section-label">
-            04 — SKILLS
-        </p>
-
-        <h2>
-            Technical Skills
-        </h2>
-
+        <div class="section-heading">
+            <p class="section-label">04 — SKILLS</p>
+            <h2>Technical Skills</h2>
+            <p class="section-sub">Core languages, cloud ecosystems, storage engines, and distributed architecture tools.</p>
+        </div>
 
         <div class="skills-grid">
-
-
             <div class="skill-card">
-
-                <h3>
-                    Backend
-                </h3>
-
-                <p>
-                    Java · Spring Boot · REST APIs ·
-                    Microservices · JPA · JWT ·
-                    Python · C++
-                </p>
-
+                <h3>Programming &amp; Web</h3>
+                <div class="skill-chips">
+                    <span>Java (Expert)</span>
+                    <span>Python</span>
+                    <span>SQL</span>
+                    <span>Oracle DB</span>
+                    <span>Postgres</span>
+                    <span>XML</span>
+                    <span>JSON</span>
+                    <span>XSLT</span>
+                    <span>Web Hooks</span>
+                    <span>React</span>
+                </div>
             </div>
 
-
             <div class="skill-card">
-
-                <h3>
-                    Cloud & DevOps
-                </h3>
-
-                <p>
-                    AWS · Azure · GCP · EC2 ·
-                    Docker · CI/CD · Cloud Architecture
-                </p>
-
+                <h3>Cloud Ecosystems</h3>
+                <div class="skill-chips">
+                    <span>AWS Lambda</span>
+                    <span>AWS S3</span>
+                    <span>API Gateway</span>
+                    <span>Step Functions</span>
+                    <span>SQS</span>
+                    <span>Azure Functions</span>
+                    <span>GCP Engines</span>
+                </div>
             </div>
 
-
             <div class="skill-card">
-
-                <h3>
-                    Databases
-                </h3>
-
-                <p>
-                    DynamoDB · MongoDB · Cosmos DB ·
-                    Elasticsearch · SQL
-                </p>
-
+                <h3>NoSQL &amp; Storage</h3>
+                <div class="skill-chips">
+                    <span>DynamoDB</span>
+                    <span>MongoDB</span>
+                    <span>Azure Cosmos DB</span>
+                    <span>Hibernate &amp; ORM</span>
+                    <span>Flyway DB Migration</span>
+                </div>
             </div>
 
-
             <div class="skill-card">
-
-                <h3>
-                    Frontend
-                </h3>
-
-                <p>
-                    React · TypeScript · JavaScript ·
-                    HTML · CSS
-                </p>
-
+                <h3>Architecture &amp; Messaging</h3>
+                <div class="skill-chips">
+                    <span>Distributed Systems</span>
+                    <span>Microservices</span>
+                    <span>REST API</span>
+                    <span>SOAP</span>
+                    <span>Kafka</span>
+                    <span>RabbitMQ</span>
+                    <span>Web Sockets</span>
+                </div>
             </div>
 
-
             <div class="skill-card">
-
-                <h3>
-                    Engineering
-                </h3>
-
-                <p>
-                    Distributed Systems · System Design ·
-                    Testing · RCA · Performance
-                </p>
-
+                <h3>Containers &amp; Security</h3>
+                <div class="skill-chips">
+                    <span>Docker</span>
+                    <span>Kubernetes Clusters</span>
+                    <span>Security Multithreading</span>
+                    <span>JWT</span>
+                    <span>Transaction Management</span>
+                </div>
             </div>
 
-
             <div class="skill-card">
-
-                <h3>
-                    Currently Learning
-                </h3>
-
-                <p>
-                    Machine Learning · Data Mining ·
-                    Algorithms · AI Applications
-                </p>
-
+                <h3>Automation &amp; Observability</h3>
+                <div class="skill-chips">
+                    <span>Jenkins</span>
+                    <span>Git</span>
+                    <span>GitHub</span>
+                    <span>Unit Testing</span>
+                    <span>Integration Testing</span>
+                    <span>Splunk</span>
+                    <span>Grafana</span>
+                    <span>GitHub Copilot</span>
+                </div>
             </div>
-
-
         </div>
-
     </div>
-
 </section>
 
-
-<!-- ================= EDUCATION ================= -->
-
-<section id="education" class="section">
-
+<!-- ================= EDUCATION & CERTIFICATIONS ================= -->
+<section id="education" class="section section-alt">
     <div class="container">
+        <div class="section-heading">
+            <p class="section-label">05 — EDUCATION &amp; CERTIFICATIONS</p>
+            <h2>Education</h2>
+        </div>
 
-        <p class="section-label">
-            05 — EDUCATION
-        </p>
+        <div class="edu-grid">
+            <article class="edu-card">
+                <span class="edu-year">Sep 2025 – Jun 2027</span>
+                <h3>Master of Science in Computer Science</h3>
+                <p class="edu-school">Santa Clara University · Santa Clara, CA</p>
+            </article>
 
-        <h2>
-            Education
-        </h2>
+            <article class="edu-card">
+                <span class="edu-year">Aug 2015 – May 2019</span>
+                <h3>Bachelor of Technology in Computer Science</h3>
+                <p class="edu-school">NMAM Institute of Technology · Karnataka, India</p>
+                <span class="edu-gpa">CGPA: 8.14</span>
+            </article>
+        </div>
 
+        <div class="certs-block">
+            <h3 class="certs-title">AWS Certifications</h3>
+            <div class="cert-grid">
+                <div class="cert-card">
+                    <span class="cert-icon" aria-hidden="true">AWS</span>
+                    <div>
+                        <strong>AWS Certified Developer — Associate</strong>
+                        <span>Amazon Web Services</span>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <span class="cert-icon" aria-hidden="true">AWS</span>
+                    <div>
+                        <strong>AWS Certified Cloud Practitioner</strong>
+                        <span>Amazon Web Services</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
 
-        <div class="education-list">
+<!-- ================= HIGHLIGHTED CONTACT SECTION ================= -->
+<section id="contact" class="section contact-section">
+    <div class="container">
+        <div class="contact-banner">
+            <p class="section-label">06 — CONTACT</p>
+            <h2>Let’s connect for full-time opportunities.</h2>
+            <p class="contact-lead">
+                I’m actively seeking full-time Software Engineering, Backend, and Distributed Systems roles in the Bay Area or across the US. Feel free to reach out directly via email, phone, or LinkedIn.
+            </p>
 
-
-            <div class="education-item">
-
-                <div>
-
-                    <span class="education-year">
-                        2025 — 2027
-                    </span>
-
-                    <h3>
-                        MS in Computer Science & Engineering
-                    </h3>
-
+            <div class="contact-cards">
+                <div class="contact-card">
+                    <span class="contact-card-label">Email</span>
+                    <a href="mailto:jesudasgeorge@gmail.com" class="contact-card-value">jesudasgeorge@gmail.com</a>
+                    <div class="contact-card-actions">
+                        <a href="mailto:jesudasgeorge@gmail.com" class="mini-btn primary">Send Email</a>
+                        <button type="button" class="mini-btn" data-copy="jesudasgeorge@gmail.com" data-label="Email">Copy</button>
+                    </div>
                 </div>
 
-                <p>
-                    Santa Clara University
-                    <br>
-                    Santa Clara, California
-                </p>
-
-            </div>
-
-
-            <div class="education-item">
-
-                <div>
-
-                    <span class="education-year">
-                        2015 — 2019
-                    </span>
-
-                    <h3>
-                        B.Tech in Computer Science & Engineering
-                    </h3>
-
+                <div class="contact-card">
+                    <span class="contact-card-label">Phone</span>
+                    <a href="tel:+16692103556" class="contact-card-value">+1 (669) 210-3556</a>
+                    <div class="contact-card-actions">
+                        <a href="tel:+16692103556" class="mini-btn primary">Call Now</a>
+                        <button type="button" class="mini-btn" data-copy="+1 (669) 210-3556" data-label="Phone">Copy</button>
+                    </div>
                 </div>
 
-                <p>
-                    NMAM Institute of Technology
-                    <br>
-                    India
-                </p>
+                <div class="contact-card">
+                    <span class="contact-card-label">LinkedIn</span>
+                    <a href="https://www.linkedin.com/in/jesudas-george/" target="_blank" rel="noopener noreferrer" class="contact-card-value">in/jesudas-george</a>
+                    <div class="contact-card-actions">
+                        <a href="https://www.linkedin.com/in/jesudas-george/" target="_blank" rel="noopener noreferrer" class="mini-btn primary">Open LinkedIn ↗</a>
+                    </div>
+                </div>
 
+                <div class="contact-card">
+                    <span class="contact-card-label">GitHub</span>
+                    <a href="https://github.com/jesugeorge" target="_blank" rel="noopener noreferrer" class="contact-card-value">github.com/jesugeorge</a>
+                    <div class="contact-card-actions">
+                        <a href="https://github.com/jesugeorge" target="_blank" rel="noopener noreferrer" class="mini-btn primary">Open GitHub ↗</a>
+                    </div>
+                </div>
             </div>
 
-
+            <div class="contact-resume-row">
+                <a href="Jesudas_George_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                    Download Full Resume (PDF)
+                </a>
+                <span class="location-note">Based in Santa Clara, CA · Open to Relocation</span>
+            </div>
         </div>
-
-
-        <div class="certifications">
-
-            <span>
-                AWS Certified Developer — Associate
-            </span>
-
-            <span>
-                AWS Certified Cloud Practitioner
-            </span>
-
-        </div>
-
     </div>
-
 </section>
 
-
-<!-- ================= CONTACT ================= -->
-
-<section id="contact" class="contact-section">
-
-    <div class="container">
-
-        <p class="section-label">
-            06 — CONTACT
-        </p>
-
-        <h2>
-            Let's build something useful.
-        </h2>
-
-        <p>
-
-            I'm open to software engineering conversations,
-            technical collaborations and interesting projects.
-
-        </p>
-
-
-        <div class="contact-links">
-
-            <a href="mailto:YOUR_EMAIL@example.com">
-                Email ↗
-            </a>
-
-            <a
-                href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/"
-                target="_blank"
-                rel="noopener noreferrer">
-
-                LinkedIn ↗
-
-            </a>
-
-            <a
-                href="https://github.com/YOUR_GITHUB_USERNAME"
-                target="_blank"
-                rel="noopener noreferrer">
-
-                GitHub ↗
-
-            </a>
-
-        </div>
-
-    </div>
-
-</section>
-
+</main>
 
 <!-- ================= FOOTER ================= -->
-
 <footer>
-
     <div class="container footer-content">
-
-        <span>
-            © 2026 Jesudas George
-        </span>
-
-        <span>
-            Built with HTML, CSS & JavaScript
-        </span>
-
+        <span id="footerYear">© 2026 Jesudas George</span>
+        <div class="footer-links">
+            <a href="mailto:jesudasgeorge@gmail.com">Email</a>
+            <a href="https://www.linkedin.com/in/jesudas-george/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://github.com/jesugeorge" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="#home">Back to top ↑</a>
+        </div>
     </div>
-
 </footer>
 
+<!-- ================= PROJECT DETAILS MODAL ================= -->
+<div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-card">
+        <button type="button" class="modal-close" id="modalClose" aria-label="Close project details">×</button>
+        <span class="modal-kicker" id="modalKicker">Project Details</span>
+        <h3 id="modalTitle"></h3>
+        <p class="modal-date" id="modalDate"></p>
+        <p class="modal-summary" id="modalSummary"></p>
+
+        <div class="modal-section">
+            <h4>Architecture &amp; Key Contributions</h4>
+            <ul id="modalBullets"></ul>
+        </div>
+
+        <div class="modal-section">
+            <h4>Technologies Used</h4>
+            <div class="tags" id="modalTags"></div>
+        </div>
+
+        <div class="modal-footer">
+            <a id="modalLink" href="https://github.com/jesugeorge" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                View GitHub ↗
+            </a>
+            <button type="button" class="btn btn-secondary" id="modalDone">Close</button>
+        </div>
+    </div>
+</div>
+
+<!-- Toast notification -->
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script src="script.js"></script>
-
 </body>
 </html>
